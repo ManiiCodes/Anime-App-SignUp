@@ -1,0 +1,167 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  color: white;
+  font-family: 'Open Sans', sans-serif;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+              url(../images/background.jpg) no-repeat center / cover;
+}
+
+.wrapper {
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 40px;
+  background-color: rgb(21, 21, 21);
+    gap: 20px;
+
+}
+
+.logo {
+  width: auto;
+  height: 145px;
+}
+
+nav {
+  display: flex;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+  display: inline-block;
+  padding: 10px 15px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+  background-color: brown;
+}
+
+.main {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 30px 40px;
+  gap: 70px;
+  margin: 100px auto;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1100px;
+}
+
+.main form {
+  flex: 1;
+  min-width: 300px;
+}
+
+.text-container {
+  flex: 1;
+  min-width: 300px;
+}
+
+.text-container h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.text-container p {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  font-size: 1rem;
+}
+
+textarea {
+  resize: none;
+  min-height: 120px;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border-radius: 15px;
+  border: none;
+  background-color: #f02816;
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #ff5c4d;
+}
+
+
+/* Media Queries */
+
+@media(max-width: 768px){
+  header{
+    flex-direction: column;
+    gap: 10px;
+  }
+  .main{
+    flex-direction: column-reverse;
+    justify-content: start;
+    margin: auto;
+  }
+
+ .main form, .main
+ .text-container{
+  width:100%;
+ }
+
+ .main h1{
+  font-size: 30px;
+  text-align: center;
+  line-height: 1.4;
+ }
+ .main p{
+  display: none;
+ }
+  }
+
+  @media(max-height:500px){
+    .main{
+      margin: 0px auto;
+    
+    }
+    .main h1{
+      font-size: 36px;
+    }
+  }
